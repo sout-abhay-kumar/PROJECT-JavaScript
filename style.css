@@ -1,0 +1,111 @@
+/* Create a button to switch between dark and light mode */
+
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 1s, color 0.3s; /* Smooth transition */
+    text-align: center;
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: rgb(46, 45, 45);
+    color: white;
+}
+
+.space-img img{
+    width: 350px;
+    height: 200px;
+    object-fit: cover;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.space-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 9px;
+}
+
+button {
+    background-color: #007bff; /* Blue background */
+    color: white; /* White text */
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out; /* Smooth transition */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Adds shadow */
+    width: 180px;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: scale(1.05); /* Slightly enlarges button */
+}
+
+/* Active/Click Effect */
+button:active {
+    transform: scale(0.95); /* Slightly shrinks button when clicked */
+}
+
+#prev, #next {
+    display: inline;
+    padding: 27px;
+}
+
+.start-btn, .stop-btn, .reset-btn {
+    display: inline;
+    padding: 27px;
+}
+
+textarea {
+    border-radius: 10px;
+    width: 500px;
+    height: 60px;
+    font-size: 18px;
+    padding: 10px;
+    margin: 20px;
+    border: 3px solid #007bff;
+    border-radius: 10px;
+    resize: none;
+}
+
+textarea:focus {
+    border-color: #0056b3; /* Darker blue on focus */
+    box-shadow: 0 0 5px rgba(0, 91, 187, 0.5); /* Glowing effect */
+}
+
+input {
+    font-size: 18px; /* Increases text size */
+    padding: 10px; /* Adds spacing inside the input */
+    margin: 20px;
+    width: 400px; /* Makes input take full width */
+    border: 2px solid #007bff; /* Adds border */
+    border-radius: 5px; /* Rounds the corners */
+    outline: none; /* Removes default blue outline */
+}
+
+/* Optional: Add hover and focus effects */
+input:focus {
+    border-color: #0056b3; /* Darker blue on focus */
+    box-shadow: 0 0 5px rgba(0, 91, 187, 0.5); /* Glowing effect */
+}
+
+#bgbtn , #guessBtn {
+    margin-right: 35px;
+}
+
+#refresh, #restart {
+    margin-left: 35px;
+}
+
+/* Hide arrows for number input */
+input[type="number"]::-webkit-inner-spin-button, 
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
